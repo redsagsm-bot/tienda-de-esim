@@ -1,1 +1,1 @@
-PLACEHOLDER_ADMIN
+$(cat /tmp/admin.js)
